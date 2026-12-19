@@ -1,0 +1,67 @@
+/* Casca das páginas: barra do topo (marca e busca) e menu lateral. O HTML sai de backend/exportar/casca.py. */
+:root{--cs-topo:56px;--cs-menu:224px}
+html{scroll-padding-top:calc(var(--cs-topo) + 8px)}
+html.cs-recolhido{--cs-menu:60px}
+body.cs{margin:0;padding:var(--cs-topo) 0 0 var(--cs-menu)}
+
+.cs-topo,.cs-menu{font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;box-sizing:border-box;background:#fff}
+.cs-topo{position:fixed;top:0;left:0;right:0;height:var(--cs-topo);z-index:20;display:flex;align-items:center;gap:16px;padding:0 20px;border-bottom:1px solid #E3E8EF}
+.cs-topo svg,.cs-menu svg{width:20px;height:20px;flex:none}
+.cs-marca{display:flex;align-items:center;gap:9px;font-weight:800;font-size:15px;color:#17212F;white-space:nowrap;text-decoration:none;min-width:236px}
+.cs-marca:hover{color:#17212F}
+.cs-marca>i{display:inline-flex;gap:2px;align-items:flex-end;height:16px}
+.cs-marca>i i{width:4px;border-radius:1px;background:#93A6C1;height:7px}
+.cs-marca>i i:nth-child(2){height:11px;background:#5E97CC}.cs-marca>i i:nth-child(3){height:16px;background:#2670B8}
+
+/* busca */
+.cs-busca{position:relative;display:flex;align-items:center;gap:8px;flex:1;max-width:520px;min-width:0;height:40px;padding:0 12px;border:1px solid #D5DCE6;border-radius:22px;background:#F7F9FB;box-sizing:border-box;color:#5C6A7C}
+.cs-busca:focus-within{border-color:#2670B8;background:#fff;box-shadow:0 0 0 3px rgba(38,112,184,.14)}
+.cs-busca input{flex:1;min-width:0;border:0;background:none;outline:0;font:inherit;font-size:14px;color:#17212F;padding:0}
+.cs-busca kbd{font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid #D5DCE6;border-radius:5px;padding:1px 7px;background:#fff;color:#5C6A7C}
+.cs-busca:focus-within kbd{display:none}
+.cs-x{border:0;background:none;cursor:pointer;color:#5C6A7C;font:inherit;padding:4px}
+.cs-x[hidden],#cs-res[hidden],.cs-veu[hidden]{display:none}
+#cs-res{position:absolute;top:44px;left:0;right:0;max-height:min(440px,calc(100vh - var(--cs-topo) - 12px));overflow:auto;background:#fff;border:1px solid #D5DCE6;border-radius:12px;box-shadow:0 12px 32px rgba(23,33,47,.18);padding:6px 0;text-align:left}
+#cs-res .cs-cab{padding:6px 14px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#5C6A7C}
+#cs-res a{display:flex;align-items:baseline;gap:10px;padding:8px 14px;color:#17212F;text-decoration:none;cursor:pointer}
+#cs-res a[aria-selected=true]{background:#EEF5FC}
+#cs-res a b{min-width:62px;color:#18508A}
+#cs-res a span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#cs-res a small{font-size:12px;color:#8E9AAC;white-space:nowrap;max-width:150px;overflow:hidden;text-overflow:ellipsis}
+#cs-res p{margin:0;padding:10px 14px;color:#5C6A7C;line-height:1.5}
+
+/* menu lateral */
+.cs-menu{position:fixed;top:var(--cs-topo);bottom:0;left:0;width:var(--cs-menu);z-index:20;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid #E3E8EF;padding:12px 10px;overflow-y:auto;overflow-x:hidden}
+.cs-menu nav{display:flex;flex-direction:column;gap:2px;margin:0;padding:0}
+.cs-menu nav a,.cs-recolher{display:flex;align-items:center;gap:12px;height:40px;flex:none;padding:0 10px;border-radius:8px;font:600 14px 'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color:#5C6A7C;white-space:nowrap;text-decoration:none;box-sizing:border-box}
+.cs-menu nav a:hover,.cs-recolher:hover{background:#F2F5F9;color:#17212F}
+.cs-menu nav a.on{background:#EAF3FC;color:#17212F}.cs-menu nav a.on svg{color:#2670B8}
+.cs-grupo{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#8E9AAC;margin-top:10px;padding:10px 10px 4px;border-top:1px solid #EDF0F5}
+.cs-recolher{border:0;background:none;cursor:pointer;width:100%}
+.cs-ham{display:none;border:0;background:none;cursor:pointer;padding:6px;color:#17212F;border-radius:8px}
+
+/* recolhido: só os ícones */
+html.cs-recolhido .cs-menu nav a,html.cs-recolhido .cs-recolher{justify-content:center;padding:0;gap:0}
+html.cs-recolhido .cs-menu nav a span,html.cs-recolhido .cs-recolher span{display:none}
+html.cs-recolhido .cs-grupo{font-size:0;padding:0;margin:8px 4px}
+html.cs-recolhido .cs-recolher svg{transform:scaleX(-1)}
+
+/* celular: o menu vira gaveta */
+@media (max-width:759px){
+  body.cs{padding-left:0}
+  .cs-topo{gap:8px;padding:0 10px}
+  .cs-ham{display:flex}
+  .cs-marca{min-width:0}.cs-marca span{display:none}
+  .cs-busca input{font-size:16px}           /* menor que 16px faz o iPhone dar zoom ao tocar */
+  .cs-busca kbd{display:none}
+  #cs-res{position:fixed;top:calc(var(--cs-topo) - 4px);left:8px;right:8px}
+  #cs-res a small{display:none}
+  .cs-menu,html.cs-recolhido .cs-menu{width:260px;max-width:85vw;transform:translateX(-101%);transition:transform .18s ease;visibility:hidden}
+  body.cs-gaveta .cs-menu{transform:none;visibility:visible;z-index:36;box-shadow:0 10px 30px rgba(23,33,47,.2)}
+  .cs-veu{position:fixed;inset:var(--cs-topo) 0 0 0;z-index:35;background:rgba(23,33,47,.4)}
+  html.cs-recolhido .cs-menu nav a{justify-content:flex-start;padding:0 10px;gap:12px}
+  html.cs-recolhido .cs-menu nav a span{display:inline}
+  html.cs-recolhido .cs-grupo{font-size:11px;padding:10px 10px 4px;margin:10px 0 0}
+  .cs-recolher{display:none}
+}
+@media print{.cs-topo,.cs-menu,.cs-veu{display:none}body.cs{padding:0}}

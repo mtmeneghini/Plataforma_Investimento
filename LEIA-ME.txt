@@ -1,0 +1,3 @@
+Pasta gerada por backend/exportar/montar_publico.py. Nao edite aqui: refaca com o programa.
+Conteudo: index.html (home), screener.html (Screener, com screener.js, screener.css e dados/_screener.js), comparar.html, rankings.html, empresa/<TICKER>.html, dados/<TICKER>.js e molde/ (codigo da pagina, do menu e da busca).
+Fontes: CVM (Portal de Dados Abertos, licenca ODbL) e B3 (COTAHIST, pregoes anteriores ao dia corrente). Nao e recomendacao de investimento.

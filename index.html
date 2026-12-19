@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plataforma de Investimento · Saiba quanto uma ação realmente vale</title><meta name="description" content="Valor intrínseco, preço teto e margem de segurança das ações da B3, com premissas que você pode ajustar."><link rel="stylesheet" href="molde/home.css"></head><body class="h">
+<a class="h-pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="h-topo" id="topo">
+ <a class="h-marca" href="index.html"><span class="h-marca-i" aria-hidden="true"><i></i><i></i><i></i></span><span>Plataforma de Investimento</span></a>
+ <nav class="h-nav" aria-label="Seções" id="h-nav">
+  <a href="#metodo">Como calculamos</a><a href="#ferramentas">Ferramentas</a>
+ </nav>
+ <div class="h-acoes">
+  <span class="h-entrar" title="O acesso com conta chega em breve" aria-disabled="true">Entrar <em>em breve</em></span>
+  <a class="h-btn h-btn-tinta" href="screener.html">Abrir o screener</a>
+  <button class="h-ham" type="button" aria-label="Abrir o menu" aria-controls="h-nav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+ </div>
+</header>
+
+<main id="conteudo">
+<section class="h-hero">
+ <div class="h-hero-topo">
+  <div>
+   <h1>Saiba quanto uma ação realmente vale</h1>
+   <p class="h-lede">Valor intrínseco e margem de segurança das ações da B3.</p>
+  </div>
+  <div class="h-hero-busca">
+   <div class="h-busca" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="h-q" type="text" role="combobox" aria-expanded="false" aria-controls="h-res" aria-autocomplete="list" aria-label="Buscar empresa por nome ou ticker" placeholder="Busque uma empresa, ex.: PETR4" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <div id="h-res" role="listbox" aria-label="Empresas" hidden></div>
+   </div>
+  </div>
+ </div>
+ <div class="h-chips" id="h-chips" role="tablist" aria-label="Empresas de exemplo"></div>
+ <article class="h-ficha" id="h-ficha" aria-live="polite"></article>
+ <p class="h-mais"><a id="h-ver" href="#">Ver a valuation completa</a></p>
+</section>
+
+<section class="h-sec h-escuro" id="metodo">
+ <h2>O mesmo modelo para toda empresa</h2>
+ <div class="h-conta" id="h-conta"></div>
+ <p class="h-nota">Mude qualquer premissa e o valor muda na hora. Backtest em preparação: não afirmamos nada sobre desempenho passado.</p>
+</section>
+
+<section class="h-sec h-papel" id="ferramentas">
+ <h2>Ferramentas</h2>
+ <ul class="h-ferrs"><li><a class="h-ferr" href="screener.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7z"/></svg></span><b>Screener</b><span>Filtre a bolsa por mais de 160 indicadores.</span></a></li><li><a class="h-ferr" href="calculadora.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg></span><b>Calculadora</b><span>Mude as premissas e veja o valor mudar.</span></a></li><li><a class="h-ferr" href="comparar.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span><b>Comparar</b><span>Empresas lado a lado.</span></a></li><li><a class="h-ferr" href="rankings.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-8M12 20V4M19 20v-11"/></svg></span><b>Rankings</b><span>Da maior para a menor margem de segurança.</span></a></li></ul>
+</section>
+
+<section class="h-final">
+ <h2>Veja o que cada ação vale</h2>
+ <div><a class="h-btn h-btn-tinta h-btn-g" href="screener.html">Começar agora</a></div>
+ <p>Grátis e sem cadastro. Contas e planos pagos chegam em breve.</p>
+</section>
+</main>
+
+<footer class="h-rod">
+ <div class="h-rod-in">
+  <div><a href="screener.html">Screener</a><a href="calculadora.html">Calculadora</a><a href="comparar.html">Comparar</a><a href="rankings.html">Rankings</a></div>
+  <p>Dados: CVM (Portal de Dados Abertos, licença ODbL) e B3 (COTAHIST, pregões anteriores ao dia corrente).
+  Conteúdo informativo e educacional; <b>não é recomendação de investimento</b>, de compra ou de venda. O valor intrínseco e o preço teto dependem das premissas escolhidas e podem estar errados.
+  Sem garantia de exatidão, atualidade ou disponibilidade. Desempenho passado não garante resultado futuro.</p>
+ </div>
+</footer>
+<script src="dados/_indice.js"></script><script src="molde/home.js"></script></body></html>

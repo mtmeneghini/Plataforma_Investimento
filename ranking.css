@@ -1,0 +1,39 @@
+/* Ranking. Cores e base vem do estilo geral (montar_publico.py); topo e menu, de molde/casca.css. */
+main#ranking,main#ranking+.rod{max-width:1200px}
+#ranking h2{font-size:16px;margin:0 0 10px}
+.rk-pesos,.rk-hist{background:#fff;border:1px solid #E3E8EF;border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.rk-pesos ol{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:4px 18px;font-size:13.5px;color:#5C6A7C}
+.rk-pesos li{display:grid;grid-template-columns:28px minmax(0,1fr)}.rk-pesos li b{color:#17212F}
+.rk-barra{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 10px}
+.rk-chips{display:flex;gap:6px;flex-wrap:wrap}
+.rk-chips button{font:inherit;font-weight:600;color:#5C6A7C;background:#fff;border:1px solid #D5DCE6;border-radius:999px;padding:8px 14px;cursor:pointer}
+.rk-chips button[aria-pressed="true"]{background:#17212F;border-color:#17212F;color:#fff}
+.rk-chips span{font-weight:400;margin-left:4px}
+.rk-barra label{display:flex;align-items:center;gap:8px;font-size:13.5px;color:#5C6A7C}
+.rk-barra select{font:inherit;color:#17212F;background:#fff;border:1px solid #D5DCE6;border-radius:8px;padding:8px 10px}
+.rk-lista{background:#fff;border:1px solid #E3E8EF;border-radius:10px;margin:0 0 16px;overflow:hidden}
+.rk-l{display:grid;grid-template-columns:34px minmax(150px,1.3fr) 52px minmax(180px,2fr) 52px 80px 44px 74px;gap:14px;align-items:center;padding:10px 14px;border-top:1px solid #EDF0F5;color:#17212F}
+a.rk-l:hover{background:#F7F9FB;color:#17212F}a.rk-l:focus-visible{outline:2px solid #2670B8;outline-offset:-2px}
+.rk-cab{border-top:0;font-size:13px;font-weight:600;color:#5C6A7C;background:#FBFCFD}
+.rk-cab span:nth-child(n+5),.rk-n{text-align:right;white-space:nowrap}
+.rk-pos{color:#6B788A;font-weight:600}
+.rk-l.na{box-shadow:inset 4px 0 0 #1B7F4B}
+.rk-fim{padding:8px 14px;font-size:13px;font-weight:700;color:#1B7F4B;background:#EAF6EF;border-top:2px solid #1B7F4B}
+.rk-emp{min-width:0}.rk-emp b{font-size:15px}.rk-emp small{display:block;font-size:12.5px;color:#5C6A7C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rk-nota{font-size:22px;font-weight:800;text-align:right}
+.rk-n i{display:none;font-style:normal}
+.rk-vazio{padding:20px 14px;color:#5C6A7C}
+.rk-hist table{width:100%;max-width:640px;border-collapse:collapse;border:0}.rk-hist th,.rk-hist td{text-align:right;padding:8px;border-top:1px solid #EDF0F5;vertical-align:top;background:none}
+.rk-hist thead th{border-top:0;font-size:12.5px;color:#5C6A7C}.rk-hist th:first-child{text-align:left}.rk-hist small{display:block;font-size:12px;color:#5C6A7C}.rk-hist p{margin:10px 0 0;font-size:13px;color:#5C6A7C;line-height:1.55;max-width:720px}
+@media (max-width:759px){
+  main#ranking{padding:14px}
+  .rk-l{grid-template-columns:repeat(4,1fr);gap:8px 10px;padding:12px}
+  .rk-cab,.rk-pos{display:none}
+  .rk-emp{grid-column:1/4;grid-row:1}.rk-nota{grid-column:4;grid-row:1;font-size:26px}
+  .rk-reg{grid-column:1/-1;grid-row:2}
+  .rk-n{text-align:left;grid-row:3;font-weight:600}.rk-n i{display:block;font-size:12px;font-weight:400;color:#5C6A7C}
+  .rk-barra label{width:100%;min-width:0}.rk-barra select{flex:1;min-width:0;min-height:44px}.rk-chips button{min-height:40px}
+}
+/* o estilo geral trava a quebra de linha nas tabelas: aqui ela precisa quebrar no celular */
+#ranking .rk-hist th,#ranking .rk-hist td{white-space:normal}
+@media (max-width:759px){#ranking .rk-hist table{table-layout:fixed}#ranking .rk-hist th,#ranking .rk-hist td{padding:8px 4px;font-size:13px}}

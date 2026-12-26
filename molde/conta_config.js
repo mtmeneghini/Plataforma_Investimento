@@ -1,0 +1,1 @@
+window.CONTA_CFG = {"ativo": true, "url": "https://cmubibtocpmhnwpgryur.supabase.co", "chave": "sb_publishable_jwEd3R_2z54N3dGkfwQowQ_39YELam7", "google": "956616765952-9lt3o38vd59r3pq5i4c9l4tto58jb81v.apps.googleusercontent.com", "gratis": ["PETR4", "ITUB4", "BBAS3", "TAEE11", "WEGE3"]};

@@ -1,0 +1,37 @@
+/* Vencedoras. Cores e base vem do estilo geral (montar_publico.py); topo e menu, de molde/casca.css. */
+main#vencedoras,main#vencedoras+.rod{max-width:1280px}
+.ve-barra{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;margin:0 0 12px}
+.ve-barra label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#5C6A7C}
+.ve-barra select{font:inherit;color:#17212F;background:#fff;border:1px solid #D5DCE6;border-radius:8px;padding:8px 12px;min-width:220px}
+.ve-leg{font-size:13px;color:#5C6A7C;display:flex;gap:16px;flex-wrap:wrap}
+.ve-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;background:#1B7F4B;margin-right:6px;vertical-align:-1px}.ve-leg i.nao{background:#E3E8EF}
+.ve-lista{background:#fff;border:1px solid #E3E8EF;border-radius:10px}
+.ve-l{display:grid;grid-template-columns:34px minmax(130px,1.1fr) 112px minmax(220px,3fr) 92px 62px 62px;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid #EDF0F5}
+.ve-l:first-child{border-top:0}
+.ve-cab{font-size:13px;color:#5C6A7C;font-weight:600;background:#FBFCFD;border-radius:10px 10px 0 0;align-items:end}
+.ve-cab button{font:inherit;color:inherit;line-height:1.3;white-space:normal;background:none;border:0;padding:0;cursor:pointer;text-align:right}
+.ve-cab button:hover{color:#17212F}.ve-cab button.on{color:#17212F;text-decoration:underline;text-underline-offset:3px}
+.ve-pos{color:#6B788A;font-weight:600}
+.ve-emp{min-width:0}.ve-emp a{font-weight:700;font-size:15px}.ve-emp small{display:block;font-size:12.5px;color:#5C6A7C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ve-n{text-align:right;white-space:nowrap}
+.ve-p{text-align:right;white-space:nowrap}.ve-p b{font-size:18px}.ve-p small{display:block;font-size:12px;color:#5C6A7C}
+.ve-faixa{display:block;width:100%;height:22px;touch-action:pan-y;cursor:crosshair}
+.ve-anos{position:relative;height:16px;font-size:12px;font-weight:400}.ve-anos span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ve-rot{display:none}
+.ve-dica{position:fixed;z-index:40;pointer-events:none;background:#17212F;color:#fff;font-size:13px;line-height:1.5;border-radius:8px;padding:8px 10px;white-space:nowrap}
+.ve-aviso{background:#FFF7E6;border:1px solid #F0DDAE;border-radius:10px;padding:12px 14px;margin:0 0 14px;line-height:1.5;max-width:900px}
+details.ve-como{margin:16px 0 0;background:#fff;border:1px solid #E3E8EF;border-radius:10px;padding:12px 14px;line-height:1.6}
+details.ve-como summary{cursor:pointer;font-weight:700}details.ve-como ul{margin:8px 0;padding-left:20px}
+@media (max-width:1100px){.ve-l{grid-template-columns:28px minmax(110px,1fr) 100px minmax(160px,2fr) 84px 52px 52px;gap:8px}}
+@media (max-width:759px){
+  main#vencedoras{padding:14px}
+  .ve-barra select{min-height:44px;width:100%}.ve-barra label{width:100%}
+  .ve-l{grid-template-columns:repeat(3,1fr);gap:6px 10px;padding:12px}
+  .ve-pos{display:none}
+  .ve-emp{grid-column:1/3;grid-row:1}.ve-p{grid-column:3;grid-row:1}
+  .ve-faixa{grid-column:1/-1;grid-row:2;height:26px}
+  .ve-n{text-align:left;grid-row:3;font-weight:600}
+  .ve-rot{display:block;font-size:12px;font-weight:400;color:#5C6A7C}
+  .ve-cab{display:block;padding:8px 12px}.ve-cab>*{display:none}.ve-cab>.ve-eixo{display:block}
+  .ve-emp a::before{content:attr(data-pos) 'º ';color:#6B788A;font-weight:600}
+}

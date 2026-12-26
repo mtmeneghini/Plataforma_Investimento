@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plataforma de Investimento · Encontre boas empresas com preços atrativos</title><meta name="description" content="Veja se a ação está abaixo ou acima do que vale, quanto paga de dividendos e quais são as maiores oportunidades da B3, com 10 anos de balanços conferidos."><link rel="stylesheet" href="molde/home.css?v=8d52e9a7"></head><body class="h">
+<a class="h-pula" href="#conteudo">Ir para o conteúdo</a>
+<header class="h-topo" id="topo">
+ <a class="h-marca" href="index.html"><span class="h-marca-i" aria-hidden="true"><i></i><i></i><i></i></span><span>Plataforma de Investimento</span></a>
+ <nav class="h-nav" aria-label="Principal" id="h-nav"><a href="index.html" class=on aria-current=page><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-5.5h4V20"/></svg><span>Início</span></a><a href="screener.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7z"/></svg><span>Screener</span></a><a href="ranking.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-8M12 20V4M19 20v-11"/></svg><span>Ranking</span></a><a href="vencedoras.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4v3h-4z"/></svg><span>Vencedoras</span></a><a href="comparar.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg><span>Comparar</span></a><a href="calculadora.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg><span>Calculadora</span></a><a href="valuations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6M17 14l2 2 3-4"/></svg><span>Valuations</span></a><a href="meu-valuation.html" data-dono style=display:none><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/></svg><span>Meu valuation</span></a></nav>
+ <div class="h-acoes">
+  <span class="h-entrar" title="O acesso com conta chega em breve" aria-disabled="true">Entrar <em>em breve</em></span>
+  <button class="h-ham" type="button" aria-label="Abrir o menu" aria-controls="h-nav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+ </div>
+</header>
+
+<main id="conteudo">
+<section class="h-hero">
+ <div class="h-hero-in">
+  <div class="h-hero-t">
+   <h1>Encontre boas empresas com preços atrativos</h1>
+   <p class="h-lede">Veja se a ação está abaixo ou acima do que ela vale, quanto paga de dividendos e quais são as maiores oportunidades da bolsa.</p>
+   <a class="h-cta" href="screener.html">Encontrar oportunidades agora<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <div class="h-busca" role="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="h-q" type="text" role="combobox" aria-expanded="false" aria-controls="h-res" aria-autocomplete="list" aria-label="Buscar empresa por nome ou ticker" placeholder="Ou busque uma empresa, ex.: PETR4" autocomplete="off" spellcheck="false" enterkeyhint="search">
+    <div id="h-res" role="listbox" aria-label="Empresas" hidden></div>
+   </div>
+  </div>
+  <div class="h-card h-quadro" id="h-quadro" aria-live="polite">
+   <div class="h-seg-w"><span class="h-seg-d h-seg-rot" id="h-chips-rot">Navegue por estas empresas</span><div class="h-seg" id="h-chips" role="tablist" aria-label="Empresas de exemplo"></div></div>
+   <div id="h-q-corpo"></div>
+  </div>
+ </div>
+</section>
+
+<section class="h-sec h-escuro" id="simulacao">
+ <div class="h-sim">
+  <div class="h-sim-t">
+   <h2 id="h-sim-h">Na simulação, as ações abaixo do valor ganharam do CDI e do Ibovespa</h2>
+   <p class="h-sub" id="h-sim-sub">Ações que o modelo aponta abaixo do valor e do preço teto, comparadas à renda fixa e à bolsa.</p>
+   <div class="h-sim-n" id="h-sim-n"></div>
+   <a class="h-btn h-btn-azul h-btn-g" href="valuations.html">Ver as oportunidades de hoje</a>
+  </div>
+  <div>
+   <div class="h-bt" id="h-bt"></div>
+   <p class="h-bt-n">Simulação histórica com as empresas de hoje. É uma das variações que testamos: com outras datas o retorno foi menor. Resultado passado não garante resultado futuro.</p>
+   <details class="h-bt-d" id="h-bt-d" hidden><summary>Como a simulação foi feita</summary><p id="h-bt-m"></p></details>
+  </div>
+ </div>
+</section>
+<section class="h-sec" id="beneficios">
+ <div class="h-cab">
+  <h2>Tudo para decidir se uma ação está num bom preço</h2>
+  <p class="h-sub">Sem planilha e sem jargão: o modelo faz a conta e mostra o resultado.</p>
+ </div>
+ <ul class="h-bens"><li><a class="h-ben" href="screener.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><span><b>Está cara ou barata?</b><span>Compare a cotação com o valor intrínseco e veja na hora se ela está abaixo ou acima.</span></span></a></li><li><a class="h-ben" href="screener.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.5-.8-1.4-1.2-2.5-1.2-1.4 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2-.4-2.5-1.2M12 6v2M12 16v2"/></svg></span><span><b>Quanto ela paga de dividendos</b><span>A renda projetada para os próximos 12 meses, em % e em reais por ação.</span></span></a></li><li><a class="h-ben" href="#historico"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 9 11l4 4 8-9"/><path d="M15 6h6v6"/></svg></span><span><b>Dez anos de resultados</b><span>Receita e lucro de cada empresa, ano a ano, direto dos balanços.</span></span></a></li><li><a class="h-ben" href="valuations.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20V10M12 20V4M18 20v-7"/></svg></span><span><b>Ranking das oportunidades</b><span>As ações mais abaixo do valor, da maior folga para a menor.</span></span></a></li><li><a class="h-ben" href="valuations.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></svg></span><span><b>O que os modelos famosos dizem</b><span>Graham, Bazin e outros métodos clássicos lado a lado, com o consenso entre eles.</span></span></a></li><li><a class="h-ben" href="comparar.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7" height="16" rx="1.5"/><rect x="14" y="4" width="7" height="16" rx="1.5"/></svg></span><span><b>Compare ações</b><span>Duas ou mais empresas lado a lado, com os mesmos números.</span></span></a></li><li><a class="h-ben" href="screener.html"><span class="h-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg></span><span><b>Filtre a bolsa inteira</b><span>Encontre empresas por margem de segurança, dividendos e mais.</span></span></a></li></ul>
+</section>
+
+<section class="h-sec h-conf" id="confianca">
+ <div class="h-2col h-2col-i">
+  <div>
+   <h2>Números em que você pode confiar</h2>
+   <p class="h-sub">Criamos esta plataforma porque os números das plataformas mais populares nem sempre batem com os balanços.</p>
+   <ul class="h-fatos"><li><b>10 anos</b><span>de balanços direto da fonte: o que as próprias empresas publicam.</span></li><li><b>CVM</b><span>Cada número é conferido na CVM e nos materiais divulgados, empresa a empresa.</span></li></ul>
+  </div>
+  <div class="h-card h-demo" id="historico">
+   <div class="h-demo-t"><div class="h-seg" id="h-chips2" role="tablist" aria-label="Empresa do gráfico"></div></div>
+   <div class="h-demo-c"><div><b id="h-demo-n"></b><span id="h-demo-s">Lucro líquido por ano</span></div></div>
+   <div class="h-barras" id="h-barras"></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="h-rod">
+ <div class="h-rod-in">
+  <div><a href="screener.html">Screener</a><a href="calculadora.html">Calculadora</a><a href="comparar.html">Comparar</a><a href="valuations.html">Valuations</a></div>
+  <p>Dados: CVM (Portal de Dados Abertos, licença ODbL) e B3 (COTAHIST, pregões anteriores ao dia corrente).
+  Conteúdo informativo e educacional; <b>não é recomendação de investimento</b>, de compra ou de venda. O valor intrínseco e o preço teto dependem das premissas escolhidas e podem estar errados.
+  Sem garantia de exatidão, atualidade ou disponibilidade. Desempenho passado não garante resultado futuro.</p>
+ </div>
+</footer>
+<script src="dados/_indice.js?v=3d7fd82c"></script><script src="molde/conta_config.js?v=1facaa06"></script><script src="molde/conta.js?v=836db82c"></script><script src="dados/_home.js?v=c231ff01"></script><script src="dados/_backtest.js?v=070e824c"></script><script src="molde/home.js?v=ab265bc5"></script></body></html>

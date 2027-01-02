@@ -1,0 +1,84 @@
+/* Screener. As cores vêm do estilo geral (montar_publico.py); o topo e o menu, de molde/casca.css. */
+main#screener,main#screener+.rod{max-width:none}
+[hidden]{display:none!important}
+.sc-topo{margin-bottom:16px}.sc-topo h1{font-size:30px;margin:0}.sc-topo p{margin:4px 0 0;font-size:16px;color:#5C6A7C}
+.sc-painel{background:#fff;border:1px solid #E3E8EF;border-radius:16px;padding:18px;margin-bottom:26px}
+.sc-pilulas{display:flex;flex-wrap:wrap;gap:10px}
+.sc-pil{display:inline-flex;align-items:stretch;border:1.5px solid #B9CBE0;border-radius:12px;background:#fff;overflow:hidden;max-width:100%}
+.sc-pil:hover{border-color:#2670B8}.sc-pil button{font:inherit;border:0;background:none;cursor:pointer;color:#17212F;min-height:50px}
+.sc-escolhe{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;padding:6px 36px 6px 16px;position:relative;min-width:0}
+.sc-escolhe::after{content:'';position:absolute;right:15px;top:50%;width:7px;height:7px;margin-top:-6px;border:solid #2670B8;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.sc-escolhe b{font-size:15px;font-weight:700;line-height:1.25}.sc-escolhe small{font-size:13px;font-weight:600;line-height:1.25;max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-pil.on{background:#2670B8;border-color:#2670B8}.sc-pil.on button{color:#fff}.sc-pil.on .sc-escolhe::after{border-color:#fff}
+.sc-pil .sc-tirar{padding:0 14px;font-size:15px;border-left:1px solid rgba(23,33,47,.12)}.sc-pil.on .sc-tirar{border-left-color:rgba(255,255,255,.35)}
+.sc-mais{font:inherit;font-weight:700;font-size:15px;color:#2670B8;background:#EEF5FC;border:1.5px dashed #9BBBDD;border-radius:12px;padding:0 18px;min-height:53px;cursor:pointer}.sc-mais:hover{background:#E2EEFA}
+.sc-bt,.sc-busca,.sc-form input,.sc-form select,.sc-pag select{font:inherit;color:#17212F;background:#fff;border:1px solid #D5DCE6;border-radius:8px;padding:8px 12px}
+.sc-bt{cursor:pointer;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sc-bt:hover{background:#F2F5F9}.sc-bt:disabled{opacity:.45;cursor:default}
+.sc-dd{display:flex;align-items:center;justify-content:space-between;gap:8px}.sc-dd::after{content:'⌄';color:#5C6A7C}
+.sc-primario{background:#2670B8;border-color:#2670B8;color:#fff}.sc-primario:hover{background:#18508A}
+.sc-link{font:inherit;background:none;border:0;cursor:pointer;color:#2670B8;padding:4px}.sc-link.sc-forte{color:#3D4A5C;font-weight:700}
+.sc-x{font:inherit;font-size:16px;background:none;border:0;cursor:pointer;color:#5C6A7C;padding:2px 6px}.sc-x:hover{color:#17212F}
+.sc-barra{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}.sc-barra h2{font-size:22px;margin:0}
+.sc-acoes{display:flex;gap:8px;margin-left:auto}
+.sc-abas{display:flex;gap:2px;flex-wrap:wrap;border-bottom:1px solid #E3E8EF;padding:10px 0;margin:0}
+.sc-abas button{font:inherit;font-weight:600;background:none;border:0;cursor:pointer;color:#5C6A7C;padding:8px 12px;border-radius:8px}
+.sc-abas button.on{background:#E9EDF3;color:#17212F}.sc-abas b{font-size:12px;background:#5C6A7C;color:#fff;border-radius:9px;padding:1px 7px}
+.sc-rolagem{overflow-x:auto;background:#fff;border:1px solid #E3E8EF;border-radius:10px;margin-top:10px}
+.sc-tabela{border:0;border-radius:0;border-collapse:separate;border-spacing:0;overflow:visible}
+.sc-tabela td.sobe{color:#1B7F4B}.sc-tabela td.desce{color:#C0392B}
+.sc-tabela th:first-child,.sc-tabela td:first-child{position:sticky;left:0;z-index:1;background:#fff;font-weight:600}
+.sc-tabela th:first-child{background:#FBFCFD}.sc-tabela tr:hover td{background:#F7F9FC}
+.sc-emp{max-width:230px;overflow:hidden;text-overflow:ellipsis}
+.sc-pag{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 0}
+.sc-pop{position:absolute;z-index:30;background:#fff;border:1px solid #D5DCE6;border-radius:10px;box-shadow:0 10px 30px rgba(23,33,47,.16);padding:8px;width:260px;max-width:calc(100vw - 16px);box-sizing:border-box}
+.sc-pop.larga{width:330px}.sc-pop .sc-busca{width:100%;box-sizing:border-box;margin-bottom:6px}
+.sc-rol{max-height:320px;overflow:auto}
+.sc-item{display:block;width:100%;text-align:left;font:inherit;background:none;border:0;border-radius:6px;cursor:pointer;color:#17212F;padding:7px 8px}.sc-item:hover{background:#F2F5F9}
+.sc-op{display:flex;align-items:flex-start;gap:7px;padding:5px 6px;cursor:pointer;border-radius:6px;line-height:1.35}.sc-op:hover{background:#F2F5F9}.sc-op input{margin:2px 0 0}
+.sc-titulo-grupo{font-size:13px;font-weight:700;color:#5C6A7C;padding:10px 8px 4px}
+.sc-rodape{display:flex;justify-content:space-between;border-top:1px solid #EDF0F5;margin-top:6px;padding-top:6px}
+.sc-par{display:flex;align-items:center}.sc-vazio{padding:8px;color:#5C6A7C}
+.sc-form{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.sc-form select,.sc-form input{padding:6px 8px}.sc-form input{width:82px}
+.sc-veu{position:fixed;inset:0;z-index:40;background:rgba(23,33,47,.4);display:flex;justify-content:center;align-items:flex-start;padding:6vh 16px}
+.sc-janela{background:#fff;border-radius:12px;width:980px;max-width:100%;max-height:86vh;display:flex;flex-direction:column;padding:16px 20px;box-sizing:border-box}
+.sc-janela-cab{display:flex;justify-content:space-between;align-items:center;font-size:16px;margin-bottom:10px}
+.sc-janela>.sc-busca{width:280px;max-width:100%;box-sizing:border-box;margin-bottom:8px}
+.sc-janela-corpo{overflow:auto;border-top:1px solid #EDF0F5}.sc-janela h3{font-size:14px;margin:16px 0 6px}
+.sc-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));column-gap:12px}
+.sc-tabela td:first-child small{display:none}
+@media (min-width:1600px){.sc-tabela th,.sc-tabela td{padding-left:10px;padding-right:10px}}
+@media (max-width:640px){main#screener{padding:14px}}
+/* celular: ticker e nome na mesma celula, presa a esquerda, para os numeros aparecerem ao lado */
+@media (max-width:759px){
+  .sc-bt,.sc-abas button{min-height:42px}
+  .sc-abas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:10px 14px}.sc-abas::-webkit-scrollbar{display:none}.sc-abas button{flex:none;white-space:nowrap}
+  .sc-cn{display:none}
+  .sc-tabela th,.sc-tabela td{padding:10px 12px;font-size:14.5px}.sc-tabela th{font-size:13px}
+  .sc-tabela th:first-child,.sc-tabela td:first-child{width:122px;min-width:122px;max-width:122px;padding-right:6px;box-shadow:1px 0 0 #E3E8EF}
+  .sc-tabela td:first-child a{display:block;font-weight:700;font-size:15px}
+  .sc-tabela td:first-child small{display:block;font-size:12.5px;font-weight:400;line-height:1.3;color:#5C6A7C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sc-pag{gap:10px}.sc-pag span:last-child{width:100%;text-align:center}
+}
+
+/* atalhos: telas prontas */
+.sc-rapidas{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid #EDF0F5}
+.sc-rapidas>span{font-size:14px;font-weight:700;color:#5C6A7C;margin-right:4px}
+.sc-rapidas button{font:inherit;font-weight:600;font-size:14px;color:#18508A;background:#F2F6FB;border:1px solid transparent;border-radius:999px;padding:8px 14px;cursor:pointer;min-height:40px}
+.sc-rapidas button:hover{background:#E4EEF9}.sc-rapidas button.on{background:#17212F;color:#fff}
+.sc-rapidas .sc-outras{background:none;color:#2670B8;text-decoration:underline;text-underline-offset:4px}.sc-rapidas .sc-outras.on{color:#fff;text-decoration:none}
+/* menu de cada filtro */
+.sc-pop-cab{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:4px 6px}.sc-pop-cab b{font-size:16px}
+.sc-pronto{font:inherit;font-weight:700;color:#fff;background:#2670B8;border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+.sc-pop-ajuda{margin:0 6px 8px;font-size:14px;line-height:1.4;color:#5C6A7C}
+.sc-rodape.sc-vert{flex-direction:column}
+@media (max-width:640px){
+  .sc-painel{padding:12px;margin-bottom:20px}
+  .sc-pilulas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sc-pil .sc-escolhe{flex:1;padding:6px 26px 6px 12px}.sc-escolhe::after{right:10px}.sc-escolhe b{font-size:14px}.sc-escolhe small{max-width:100%}.sc-escolhe small{display:block;width:100%}
+  .sc-pil .sc-tirar{padding:0 10px}.sc-mais{padding:0 8px;font-size:14px}
+  .sc-rapidas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:12px -12px 0;padding:12px 12px 0}.sc-rapidas::-webkit-scrollbar{display:none}.sc-rapidas>*{flex:none;white-space:nowrap}
+  .sc-pop{position:fixed;left:0!important;right:0;top:auto!important;bottom:0;width:auto!important;max-width:none;border-radius:18px 18px 0 0;border-width:1px 0 0;box-shadow:0 -12px 40px rgba(23,33,47,.28);padding:12px 12px calc(12px + env(safe-area-inset-bottom));max-height:75vh;overflow:auto}
+  .sc-pop .sc-rol{max-height:38vh}.sc-pop .sc-item,.sc-pop .sc-op{min-height:44px;display:flex;align-items:center}.sc-pop input,.sc-pop select{font-size:16px}
+}
+/* no celular o filtro ligado dispensa a seta: o ✕ e o valor já dizem que ele está em uso */
+@media (max-width:640px){.sc-pil.on .sc-escolhe{padding-right:6px}.sc-pil.on .sc-escolhe::after{display:none}.sc-escolhe b{overflow-wrap:anywhere}}
+@media (max-width:359px){.sc-escolhe::after{display:none}.sc-pil .sc-escolhe{padding:6px 8px}.sc-pil .sc-tirar{padding:0 8px}.sc-escolhe b{font-size:13px}}

@@ -1,0 +1,80 @@
+/* Vencedoras. Cores e base vem do estilo geral (montar_publico.py); topo e menu, de molde/casca.css.
+   A linha do meio de cada grafico e o Ibovespa. */
+main#vencedoras,main#vencedoras+.rod{max-width:1180px}
+.ve-perg{font-size:clamp(19px,2.2vw,23px);line-height:1.25;letter-spacing:-.02em;margin:8px 0 6px;color:#17212F}
+.ve-explica{margin:0 0 10px;color:#5C6A7C;font-size:15px;line-height:1.5;max-width:70ch}.ve-explica b{color:#17212F}
+.ve-leg{list-style:none;display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 18px;padding:0;font-size:13.5px;color:#17212F}
+.ve-leg li{display:flex;align-items:center;gap:7px}
+.ve-leg i{width:11px;height:14px;border-radius:2px 2px 0 0;background:#1B7F4B}.ve-leg i.desce{background:#CF5F4C;border-radius:0 0 2px 2px}
+.ve-leg i.ibov{width:18px;height:2px;border-radius:0;background:#17212F}
+
+.ve-barra{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end;margin:0 0 12px}
+.ve-prazo{border:0;margin:0;padding:0;display:flex;background:#EDF1F6;border-radius:12px;padding:4px;gap:4px;position:relative;margin-top:20px}
+.ve-prazo legend{position:absolute;top:-23px;left:0;font-size:13px;font-weight:600;color:#5C6A7C;padding:0}
+.ve-prazo label{cursor:pointer}.ve-prazo input{position:absolute;opacity:0;pointer-events:none}
+.ve-prazo span{display:block;padding:9px 20px;border-radius:9px;font-weight:700;font-size:14px;color:#5C6A7C}
+.ve-prazo input:checked+span{background:#17212F;color:#fff}
+.ve-prazo input:focus-visible+span{outline:2px solid #2F5FB0;outline-offset:2px}
+.ve-sel{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#5C6A7C}
+.ve-sel select{font:inherit;font-size:14px;color:#17212F;background:#fff;border:1px solid #D5DCE6;border-radius:9px;padding:9px 12px;min-width:190px;height:44px}
+
+.ve-lista{background:#fff;border:1px solid #E3E8EF;border-radius:14px;overflow:clip}
+.ve-item{border-top:1px solid #EDF0F5}
+.ve-l{display:grid;grid-template-columns:40px minmax(110px,170px) 92px minmax(200px,1fr) 120px 14px;gap:16px;align-items:center;width:100%;padding:10px 18px}
+button.ve-l{font:inherit;color:inherit;text-align:left;background:none;border:0;cursor:pointer}
+button.ve-l:hover{background:#F7F9FC}button.ve-l:focus-visible{outline:2px solid #2F5FB0;outline-offset:-2px}
+.ve-cab{font-size:12.5px;font-weight:600;color:#5C6A7C;background:#FBFCFD;padding-top:9px;padding-bottom:9px}
+.ve-eixo{display:flex;justify-content:space-between;gap:8px}
+.ve-pos{color:#6B788A;font-weight:700;font-variant-numeric:tabular-nums}
+.ve-emp{min-width:0;display:block}.ve-emp b{display:block;font-size:16px}.ve-emp small{display:block;font-size:12.5px;color:#5C6A7C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ve-p{text-align:right;white-space:nowrap}.ve-p b{display:block;font-size:26px;line-height:1.05;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.ve-p small,.ve-v small{display:block;font-size:12px;color:#5C6A7C}
+.ve-v{text-align:right;white-space:nowrap}.ve-v b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
+.bom b,b.bom,.ve-res.bom{color:#1B7F4B}.ruim b,b.ruim{color:#B23A2A}
+.ve-mini{display:block;width:100%;height:46px}
+.ve-mini .sobe,.ve-grande .sobe{fill:#1B7F4B}.ve-mini .desce,.ve-grande .desce{fill:#CF5F4C}
+.ibov{stroke:#17212F;stroke-width:1;vector-effect:non-scaling-stroke}
+.ve-seta{width:8px;height:8px;border-right:2px solid #8A97A8;border-bottom:2px solid #8A97A8;transform:rotate(45deg);justify-self:end}
+.aberta .ve-seta{transform:rotate(225deg)}
+.ve-item.aberta{background:#F6F9FD;box-shadow:inset 4px 0 0 #17212F}
+.aberta .ve-mini{visibility:hidden}
+
+.ve-det{padding:2px 18px 18px 74px}
+.ve-frase{margin:0 0 10px;font-size:15px}
+.ve-quadro{display:grid;grid-template-columns:58px minmax(0,1fr);gap:8px}
+.ve-escala{position:relative;height:220px;font-size:11.5px;color:#5C6A7C}.ve-escala span{position:absolute;right:0;transform:translateY(-50%);white-space:nowrap}
+.ve-escala span:first-child{transform:none}.ve-escala span:last-child{transform:translateY(-100%)}
+.ve-grande{display:block;width:100%;height:220px;background:#fff;border:1px solid #E3E8EF;border-radius:8px;cursor:crosshair;touch-action:pan-y}
+.ve-grande:focus-visible{outline:2px solid #2F5FB0;outline-offset:2px}
+.ve-grande .marca{fill:#D9E2F0}
+.ve-anos{position:relative;height:18px;margin-top:4px;font-size:12px;color:#5C6A7C}.ve-anos span{position:absolute;transform:translateX(-50%)}
+.ve-ler{display:flex;flex-wrap:wrap;align-items:center;gap:8px 26px;margin:8px 0 12px 66px;padding:10px 14px;background:#fff;border:1px solid #E3E8EF;border-radius:10px;min-height:44px}
+.ve-quando{color:#5C6A7C;font-size:13.5px;min-width:270px}.ve-quando b{color:#17212F}
+.ve-num small{display:block;font-size:12px;color:#5C6A7C}.ve-num b{font-size:19px;font-variant-numeric:tabular-nums}
+.ve-res{font-weight:800;font-size:15px;margin-left:auto}.ve-res.ruim{color:#B23A2A}
+.ve-ir{display:inline-block;margin-left:66px;font-weight:700}
+.ve-vazio{padding:18px;margin:0;color:#5C6A7C}
+details.ve-como{margin:16px 0 0;background:#fff;border:1px solid #E3E8EF;border-radius:10px;padding:12px 14px;line-height:1.6}
+details.ve-como summary{cursor:pointer;font-weight:700}details.ve-como ul{margin:8px 0;padding-left:20px}
+
+@media (max-width:1000px){.ve-l{grid-template-columns:32px minmax(90px,130px) 78px minmax(150px,1fr) 100px 10px;gap:10px;padding-left:12px;padding-right:12px}}
+@media (max-width:759px){
+  main#vencedoras{padding:14px}
+  .ve-prazo{width:100%}.ve-prazo label{flex:1;text-align:center}.ve-prazo span{padding:11px 4px}
+  .ve-sel{flex:1 1 140px;min-width:0}.ve-sel select{min-width:0;width:100%}
+  .ve-l{grid-template-columns:30px minmax(0,1fr) auto 10px;grid-template-areas:'pos emp p seta' 'graf graf graf graf' 'v v v v';gap:6px 8px;padding:12px}
+  .ve-pos{grid-area:pos}.ve-emp{grid-area:emp}.ve-p{grid-area:p}.ve-seta{grid-area:seta}.ve-mini{grid-area:graf;height:44px}
+  button.ve-l .ve-v{grid-area:v;text-align:left;display:flex;gap:5px;align-items:baseline}button.ve-l .ve-v b{font-size:14px}
+  .ve-cab{display:none}
+  .aberta .ve-mini{display:none}
+  .ve-det{padding:0 12px 14px}
+  .ve-quadro{grid-template-columns:34px minmax(0,1fr);gap:4px}
+  .ve-escala,.ve-grande{height:190px}.ve-escala span:nth-child(2){display:none}
+  .ve-anos span:nth-child(even){display:none}
+  .ve-ler{margin-left:0;gap:8px 20px}.ve-quando{min-width:100%}.ve-ir{margin-left:0;padding:8px 0}
+}
+
+/* as duas visões do ranking */
+.rk-vistas{display:inline-flex;gap:4px;background:#EDF1F6;border-radius:12px;padding:4px;margin:4px 0 14px;max-width:100%}
+.rk-vistas a{padding:9px 16px;border-radius:9px;font-weight:700;font-size:14px;color:#5C6A7C;text-decoration:none;white-space:nowrap}
+.rk-vistas a[aria-current=page]{background:#fff;color:#17212F;box-shadow:0 1px 3px rgba(23,33,47,.14)}
+@media (max-width:480px){.rk-vistas{display:flex}.rk-vistas a{flex:1;white-space:normal;text-align:center;padding:8px 6px;font-size:13px;display:flex;align-items:center;justify-content:center}}
